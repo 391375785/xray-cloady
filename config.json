@@ -1,10 +1,22 @@
 {
   "log": {"loglevel": "warning"},
-  "inbounds": [{
-    "port": 3000,
-    "protocol": "vless",
-    "settings": {"clients": [{"id": "ea15ce61-6642-425f-9b73-8b5bcf17561d"}], "decryption": "none"},
-    "streamSettings": {"network": "ws", "wsSettings": {"path": "/vless"}}
-  }],
+  "inbounds": [
+    {
+      "port": 3000,
+      "protocol": "vless",
+      "settings": {"clients": [{"id": "ea15ce61-6642-425f-9b73-8b5bcf17561d"}], "decryption": "none"},
+      "streamSettings": {"network": "ws", "wsSettings": {"path": "/vless"}}
+    },
+    {
+      "port": 3001,
+      "protocol": "http",
+      "settings": {"accounts": [{"user": "hua", "pass": "v4nXpWDj4iTdG_-3"}], "allowTransparent": false}
+    },
+    {
+      "port": 3002,
+      "protocol": "socks",
+      "settings": {"accounts": [{"user": "hua", "pass": "v4nXpWDj4iTdG_-3"}], "auth": "password", "udp": true}
+    }
+  ],
   "outbounds": [{"protocol": "freedom", "settings": {}}]
 }
